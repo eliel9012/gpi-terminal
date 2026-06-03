@@ -1,0 +1,25 @@
+{
+    "_comment": "GPi Terminal — button mapping and SSH config. Run map_buttons.py to discover button indices.",
+
+    "button_a":       0,
+    "button_b":       1,
+    "button_x":       2,
+    "button_y":       3,
+    "button_select":  4,
+    "button_start":   6,
+    "button_l":       9,
+    "button_r":       10,
+
+    "hat_index":      0,
+    "axis_x":         0,
+    "axis_y":         1,
+    "axis_dead":      0.5,
+
+    "use_ssh":        false,
+    "ssh_host":       "192.168.1.10",
+    "ssh_user":       "pi",
+    "ssh_extra":      [],
+
+    "move_delay_ms":  180,
+    "fullscreen":     true
+}
