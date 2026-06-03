@@ -4,6 +4,8 @@ Virtual keyboard SSH/local terminal for **GPi Case** running RetroPie on Raspber
 
 No physical keyboard needed — navigate with D-pad, type with face buttons.
 
+![GPi Terminal preview](preview.png)
+
 ```
 ┌─────────────────────────────────────────┐
 │ pi@remote:~$ ssh pi@192.168.1.10        │  ← terminal output
